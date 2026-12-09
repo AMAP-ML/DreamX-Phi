@@ -1,0 +1,18 @@
+# Public inference dependencies; this is an input list, not a tested environment lock.
+# Install the matching torch + torchvision CUDA builds separately using the
+# selected accelerator environment's versions (see INFERENCE.md).
+# Pin these packages only after cloud import, load, and generation validation.
+accelerate
+diffusers
+transformers
+safetensors
+numpy
+einops
+omegaconf
+Pillow
+opencv-python-headless
+imageio
+imageio-ffmpeg
+# UMT5 tokenizer support, including conversion when only spiece.model exists.
+sentencepiece
+protobuf

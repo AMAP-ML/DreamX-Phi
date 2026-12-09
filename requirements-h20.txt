@@ -1,0 +1,12 @@
+# Candidate H20/CUDA environment, not a cloud-validated lock file.
+# Install the torch/torchvision cu124 wheels first with setup_h20_env.sh.
+-r requirements.txt
+torch==2.6.0
+torchvision==0.21.0
+diffusers==0.33.1
+transformers==4.49.0
+accelerate==1.4.0
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+protobuf==3.20.3
+# FlashAttention 2.8.3 is installed separately by setup_h20_env.sh from a hash-pinned official wheel, after Torch.
